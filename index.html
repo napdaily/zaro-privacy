@@ -1,13 +1,151 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Zaro privacy notice · NapDaily Labs</title><style>body{margin:4rem auto;padding:0 1.25rem;max-width:42rem;color:#133133;background:#f2f5f5;font:17px/1.6 system-ui;overflow-wrap:anywhere}h1,h2{line-height:1.2}h2{margin-top:2rem}a{color:#12505a}</style><main><h1>Zaro privacy notice</h1>
-<p>NapDaily Labs · Updated 23 December 2026</p>
-<p>Zaro converts currencies without an account. The app stores your latest amount, selected currencies, custom rates, preferences, named currency groups, pending alerts, the last 30 recorded conversions, downloaded rates, and chart data you viewed or the widget shows, on your device. Clear conversion history from Conversions. To remove all app data, clear storage in Android settings or uninstall the app.</p>
-<h2>Rates and notifications</h2>
-<p>Opening the app or restarting the device requests daily USD reference rates from Frankfurter. Historical charts and the home screen widget request the selected currency pair and date range. ExchangeRate-API supplies backup rates when the primary request fails, and Currency-API, an open-source dataset served through the jsDelivr and Cloudflare content networks, when both are unavailable. The providers receive normal request information, including your IP address. The app does not send entered amounts, group names, custom rates or alert targets to these services. Optional background checks use network access. Android delivers enabled notifications locally. Notification text and the widget may be visible to people who can see your screen.</p>
-<h2>Scanning, clipboard and sharing</h2>
-<p>Camera access is optional. Live frames and images selected for recognition are processed on your device. When a price tag shows no currency, the app checks which country your mobile network or time zone is in to suggest one; this stays on your device and is not saved or sent. Zaro does not upload your photos to rate providers or keep a photo library. A separate camera app may retain photos under its own settings. Google ML Kit can send diagnostics and usage information to Google, including device and app information, identifiers, performance and API configuration. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a>.</p>
-<p>Copy sends an amount to the system clipboard. Paste reads text when requested. Sharing opens the Android share sheet. You choose the receiving app, which handles the shared text under its own terms.</p>
-<h2>Retention and choices</h2>
-<p>Saved information stays on your device until replaced, removed or cleared. You can revoke camera and notification permissions in Android settings. Providers handle their own network logs and diagnostics under their policies. For information about the services, see <a href="https://frankfurter.dev/">https://frankfurter.dev/</a>, <a href="https://www.exchangerate-api.com/privacy">https://www.exchangerate-api.com/privacy</a>, <a href="https://github.com/fawazahmed0/exchange-api">https://github.com/fawazahmed0/exchange-api</a>, <a href="https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net">https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net</a> and <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zaro privacy policy</title>
+<meta name="description" content="What Zaro keeps on your phone, what it requests online, and how to remove your data.">
+<meta name="theme-color" content="#133133">
+<style>
+:root{color-scheme:light dark;--bg:#fafafa;--ink:#141414;--soft:#595959;--line:#e4e4e4;--panel:#f0f1f0;--link:#12505a}
+@media(prefers-color-scheme:dark){:root{--bg:#121212;--ink:#f5f5f5;--soft:#ababab;--line:#2c2c2c;--panel:#1c1c1c;--link:#8fcdd3}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,Roboto,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+.wrap{max-width:1040px;margin:auto;padding-inline:24px}
+header{background:#133133;color:#f2f5f5}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:center;padding-block:56px}
+header svg{width:100%;display:block}
+.app{font-weight:600;margin:0 0 20px}
+h1{font-size:clamp(36px,6vw,52px);line-height:1.08;letter-spacing:-.02em;margin:0 0 16px}
+header p{max-width:34em;margin:0;color:#c9d6d6}
+header .app{color:#d4a359}
+header .date{margin-top:20px;font-size:15px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;padding-block:40px;margin:0;border-bottom:1px solid var(--line)}
+.facts dt{font-weight:650;font-size:19px;line-height:1.3;margin-bottom:6px}
+.facts dd{margin:0;color:var(--soft);font-size:16px}
+.body{display:grid;grid-template-columns:200px minmax(0,1fr);gap:64px;padding-block:48px 72px}
+nav{position:sticky;top:32px;align-self:start;font-size:15px}
+nav a{display:block;padding:7px 0;color:var(--soft);text-decoration:none}
+nav a:hover{color:var(--ink)}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:3px}
+section+section{margin-top:52px}
+h2{font-size:27px;line-height:1.2;letter-spacing:-.01em;margin:0 0 14px}
+h3{font-size:17px;margin:26px 0 4px}
+main p{margin:0 0 14px;max-width:66ch}
+ul{margin:0 0 16px;padding-left:20px;max-width:66ch}
+li{padding:3px 0}li::marker{color:#b98a42}
+.who{margin:22px 0;border-top:1px solid var(--line)}
+.who div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.who dt{font-weight:600}.who dd{margin:0;color:var(--soft);font-size:16px}
+.mail{background:var(--panel);border-radius:12px;padding:24px}
+.mail p:last-child{margin:0}
+.mail a{font-size:20px;font-weight:600}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+footer .wrap{padding-block:24px}
+@media(max-width:760px){
+header .wrap{grid-template-columns:1fr;padding-block:32px 40px;gap:20px}
+header svg{width:112px;margin-left:-8px;order:-1}
+.facts{grid-template-columns:1fr;gap:22px;padding-block:32px}
+.body{grid-template-columns:1fr;padding-block:36px 56px}
+nav{display:none}
+.who div{grid-template-columns:1fr;gap:2px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav{display:none}.body{display:block}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div>
+<p class="app">Zaro by NapDaily Labs</p>
+<h1>Privacy policy</h1>
+<p>Zaro converts currencies without an account. This page explains what stays on your phone, what the app requests online, and how to remove your data.</p>
+<p class="date">Updated 23 December 2026</p>
+</div>
+<svg viewBox="270 285 484 454" aria-hidden="true"><path fill="#F2F5F5" d="M424,602 A133,133 0,1 1,568 402 L588,393 578,460 524,422 544,413 A107,107 0,1 0,428 576 Z"/><path fill="#D4A359" d="M600,422 A133,133 0,1 1,456 622 L436,631 446,564 500,602 480,611 A107,107 0,1 0,596 448 Z"/><path fill="#F2F5F5" d="M438,400 H456 V413 C473,415 484,425 486,443 H464 C462,433 456,429 446,429 C436,429 430,434 430,442 C430,451 438,454 452,458 C479,465 488,474 488,491 C488,510 476,522 456,525 V539 H438 V525 C419,522 408,512 405,493 H427 C430,504 437,509 448,509 C460,509 466,503 466,495 C466,486 460,482 444,478 C419,471 408,464 408,445 C408,428 420,416 438,413 Z"/><path fill="#D4A359" d="M619,509 L612,526 C605,521 597,517 587,517 C571,517 562,525 557,540 H606 L601,554 H554 Q553,559 554,564 H597 L592,578 H557 C562,593 572,601 587,601 Q601,601 613,592 L619,609 Q605,619 586,619 C561,619 542,604 535,578 H518 L523,564 H533 V554 H518 L523,540 H535 C542,515 561,499 587,499 Q605,499 619,509 Z"/></svg>
+</div></header>
+
+<div class="wrap">
+<dl class="facts">
+<div><dt>No account</dt><dd>You can use Zaro without signing up.</dd></div>
+<div><dt>Amounts aren't sent to rate services</dt><dd>They receive a request for rates, not what you typed.</dd></div>
+<div><dt>Scanning runs on your phone</dt><dd>Camera access is optional. Google ML Kit may send diagnostics to Google.</dd></div>
+</dl>
+
+<div class="body">
+<nav aria-label="Sections">
+<a href="#stored">Stored on your phone</a>
+<a href="#online">Online requests</a>
+<a href="#scanning">Camera and scanning</a>
+<a href="#sharing">Clipboard and sharing</a>
+<a href="#notifications">Notifications and widget</a>
+<a href="#choices">Remove your data</a>
+<a href="#contact">Contact</a>
+</nav>
+<main>
+<section id="stored">
+<h2>Stored on your phone</h2>
+<p>The app stores this information on your device:</p>
+<ul>
+<li>Your latest amount and selected currencies</li>
+<li>Custom rates, preferences and named currency groups</li>
+<li>Pending alerts</li>
+<li>The last 30 recorded conversions</li>
+<li>Downloaded rates, and chart data you viewed or the widget shows</li>
+</ul>
+</section>
+
+<section id="online">
+<h2>Online requests</h2>
+<p>Opening the app or restarting the device requests daily USD reference rates. Optional background checks also use network access.</p>
+<dl class="who">
+<div><dt><a href="https://frankfurter.dev/">Frankfurter</a></dt><dd>Daily rates. Historical charts and the home screen widget also request the selected currency pair and date range.</dd></div>
+<div><dt><a href="https://www.exchangerate-api.com/privacy">ExchangeRate-API</a></dt><dd>Backup rates when the primary request fails.</dd></div>
+<div><dt><a href="https://github.com/fawazahmed0/exchange-api">Currency-API</a></dt><dd>Backup rates when both are unavailable. This open-source dataset is served through the <a href="https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net">jsDelivr</a> and Cloudflare content networks.</dd></div>
+</dl>
+<p>These providers receive normal request information, including your IP address, and handle their own network logs and diagnostics under their policies. The app does not send entered amounts, group names, custom rates or alert targets to these services.</p>
+</section>
+
+<section id="scanning">
+<h2>Camera and scanning</h2>
+<p>Camera access is optional. Live frames and images selected for recognition are processed on your device. Zaro does not upload your photos to rate providers or keep a photo library. A separate camera app may retain photos under its own settings.</p>
+<h3>Suggesting a currency</h3>
+<p>When a price tag shows no currency, the app checks which country your mobile network or time zone is in to suggest one. This stays on your device and is not saved or sent.</p>
+<h3>Google ML Kit</h3>
+<p>ML Kit can send diagnostics and usage information to Google, including device and app information, identifiers, performance and API configuration. See Google's <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a> and <a href="https://policies.google.com/privacy">privacy policy</a>.</p>
+</section>
+
+<section id="sharing">
+<h2>Clipboard and sharing</h2>
+<p>Copy sends an amount to the system clipboard. Paste reads text when requested.</p>
+<p>Sharing opens the Android share sheet. You choose the receiving app, which handles the shared text under its own terms.</p>
+</section>
+
+<section id="notifications">
+<h2>Notifications and widget</h2>
+<p>Android delivers enabled notifications locally. Notification text and the widget may be visible to people who can see your screen.</p>
+</section>
+
+<section id="choices">
+<h2>Remove your data</h2>
+<p>Saved information stays on your device until replaced, removed or cleared.</p>
+<ul>
+<li><b>Conversion history:</b> clear it from Conversions.</li>
+<li><b>All app data:</b> clear storage in Android settings or uninstall the app.</li>
+<li><b>Camera and notifications:</b> revoke either permission in Android settings.</li>
+</ul>
+</section>
+
+<section id="contact" class="mail">
 <h2>Contact</h2>
-<p>Contact NapDaily Labs at <a href="mailto:napdaily@gmail.com">napdaily@gmail.com</a> for Zaro support or privacy questions.</p>
-</main></html>
+<p>Contact NapDaily Labs for Zaro support or privacy questions.</p>
+<p><a href="mailto:napdaily@gmail.com">napdaily@gmail.com</a></p>
+</section>
+</main>
+</div>
+</div>
+<footer><div class="wrap">Zaro by NapDaily Labs</div></footer>
+</body>
+</html>
